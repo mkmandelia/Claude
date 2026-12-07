@@ -1,0 +1,6 @@
+keys/
+build/
+twa/
+*.aab
+*.apk
+.bw/
