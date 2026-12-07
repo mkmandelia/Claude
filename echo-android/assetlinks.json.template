@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "ch.bioquantiq.echo",
+    "sha256_cert_fingerprints": [
+      "PLAY_APP_SIGNING_KEY_SHA256  (Play Console > Test and release > App integrity)",
+      "UPLOAD_KEY_SHA256            (printed by build.sh)"
+    ]
+  }
+}]
